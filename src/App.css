@@ -1,0 +1,36 @@
+h2{
+    font-weight: 700px;
+    font-size: 50px;
+}
+.row{
+    position: relative;
+     left:310px;
+    margin: 10px;
+    width:55%;
+    font-weight: 300px;
+    font-size: 20px;
+}
+.input{
+    width:100%;
+}
+.col-sm-6{
+   
+    text-align: left;
+}
+.col-sm-4 {
+   
+    text-align: left;
+}
+#txt{
+    width:300px;
+}
+button{
+    min-width:70px;
+    max-width: 60px;
+}
+.t{
+    padding-top: 3px;
+}
+.d{
+    padding-top: 3px;
+}
