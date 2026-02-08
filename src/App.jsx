@@ -1,7 +1,6 @@
 import Heading from "./components/Heading";
 import Filler from "./components/Filler";
 import Todo1 from "./components/Todo1";
-import Todo2 from "./components/Todo2";
 import "./App.css";
 function App(){
   let task=["buy milk","go to college"];
@@ -11,8 +10,8 @@ return(
     <Heading></Heading>
     <div className="container text-center">
  <Filler></Filler>
-  <Todo1 Tasks={task[0]} Dates={date} ></Todo1> 
-  <Todo2 Tasks={task[1]} Dates={date} ></Todo2>
+ {task.length===0 && <h3>No TODO Updated yet</h3>}
+  {task.map(item=><Todo1 Tasks={item} Dates={date} ></Todo1> )}
 </div>
   </center>
 );
